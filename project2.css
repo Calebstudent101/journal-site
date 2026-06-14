@@ -1,0 +1,240 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    
+    font-family: 'Poppins', sans-serif;
+    
+}
+
+.logo{
+    color: #6366f1;
+    width: 24px;
+    margin-left: 10px;
+    
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 30px;
+    background-color: #0f172a;
+    border-top: 1.5px solid black;
+    height: 50px;
+    
+    
+}
+.tabs{
+    display: flex;
+    gap: 0px 10px;
+    padding: 1px 60px;
+    margin-top: 3px;
+}
+
+a{
+    text-decoration: none;
+    color: #6366f1;
+}
+
+a:hover{
+    color:rgb(255, 255, 255);
+    font-weight: bold;
+}
+
+a:active{
+    text-decoration: underline;
+}
+.logo-container{
+    display: flex;
+    align-items: center;   
+    gap: 8px;
+}
+#name{
+    font-size: 12px;
+    font-weight: bold;
+    color: #6366f1;
+}
+.main{
+    height:100vh;
+    display: flex;
+    flex-direction: column;
+
+}
+
+
+#heyyy{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #7e9de379;
+    font-size: 11.5px;
+    border-radius: 20px;
+    width: 15%;
+    height: 25px;
+    padding: 8px 1px;
+    color: #7e9ce3;
+    margin-left: 20px;
+    border: 1px solid #2f69f259;
+    margin-bottom: 20px;
+
+}
+
+.home{
+    padding: 20px 10px;
+    background-color: #0f172a;
+}
+
+#heading{
+    font-weight: bold;
+    padding: 5px 0px;
+    color: white;
+    margin-left: 23px;
+
+}
+#h2{
+    margin-top: 1px;
+}
+
+#text{
+    font-size: 1rem;
+    color: #6c7077;
+    margin-left: 23px;
+}
+
+.space{
+    margin-top: 1px;
+}
+.button-container{
+    width: 23%;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 22px;
+    height: 60px;
+    margin-top: 10px;
+    
+
+}
+.button1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 5px;
+    color: white;
+    background-color: #740d0d;
+    border: 1px solid black;
+    border-radius: 9px;
+    width: 150px;
+    height: 35px;
+    
+}
+
+.button2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 9px;
+    color: rgb(83, 77, 77);
+    border: 1px solid #162c5e;
+    width: 125px;
+    background-color:#0f172a;
+    padding: 10px 5px;
+    height: 35px;
+
+}
+.section-2{
+    background-color: #740d0d;
+    flex: 1;
+    border-top: 1.5px solid black;
+    padding: 5px;
+
+}
+
+.img{
+    width: 8px;
+    height: 10px;
+    margin-left: 4px;
+}
+
+#tbs{
+    margin-left: 30px;
+    margin-top: 10px;
+    color: rgb(255, 255, 255);
+    padding: 10px 0px;
+    font-size: 14px;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: 220px 220px 220px 220px;
+    justify-content: space-between;
+    margin-top: 15px;
+    margin-left: 20px;
+    width: 80%;
+}
+.grid-item{
+    background-color: rgb(255, 255, 255, 0.08);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    padding: 5px;
+    border: 1px solid rgb(255, 255, 255, 0.15);
+    box-shadow: 0 10px 30px rgb(0, 0, 0, 0.3);
+    border-radius: 12px;
+    height: 200px;
+}
+
+#item1{
+    border-left: 4px pink solid;
+}
+#item2{
+    border-left: 4px green solid;
+}
+#item3{
+    border-left: 4px orange solid;
+}
+#item4{
+    border-left: 4px yellow solid;
+}
+
+#b1{
+    color: pink;
+}
+#b2{
+    color: green;
+}
+#b3{
+    color: orange;
+}
+#b4{
+    color: yellow;
+}
+.button2-0{
+    background-color: white;
+    border-radius: 10px;
+    padding: 3px;
+    border: 1px solid black;
+    font-size: 8px;
+    width: 60px;
+
+}
+.last h1{
+    font-size: 13px;
+    color: rgb(255, 255, 255);
+}
+.last p{
+    color: rgba(255, 255, 255, 0.436);
+    font-size: 10px;
+    margin-top: 5px;
+
+}
+.last{
+    margin-top: 5px;
+}
+
+.span{
+    font-weight: bolder;
+    font-size: 12px;
+    color:rgba(56, 51, 51, 0.58);
+    margin-top: 4px;
+}
