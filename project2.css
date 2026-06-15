@@ -23,9 +23,8 @@ body{
     background-color: #0f172a;
     border-top: 1.5px solid black;
     height: 50px;
-    
-    
 }
+
 .tabs{
     display: flex;
     gap: 0px 10px;
@@ -60,9 +59,7 @@ a:active{
     height:100vh;
     display: flex;
     flex-direction: column;
-
 }
-
 
 #heyyy{
     display:flex;
@@ -91,8 +88,8 @@ a:active{
     padding: 5px 0px;
     color: white;
     margin-left: 23px;
-
 }
+
 #h2{
     margin-top: 1px;
 }
@@ -113,9 +110,8 @@ a:active{
     margin-left: 22px;
     height: 60px;
     margin-top: 10px;
-    
-
 }
+
 .button1{
     display: flex;
     justify-content: center;
@@ -182,6 +178,7 @@ a:active{
     box-shadow: 0 10px 30px rgb(0, 0, 0, 0.3);
     border-radius: 12px;
     height: 200px;
+    position: relative;
 }
 
 #item1{
@@ -224,7 +221,7 @@ a:active{
 }
 .last p{
     color: rgba(255, 255, 255, 0.436);
-    font-size: 11px;
+    font-size: 10px;
     margin-top: 5px;
 
 }
@@ -235,6 +232,10 @@ a:active{
 .span{
     font-weight: bolder;
     font-size: 12px;
-    color:rgba(56, 51, 51, 0.58);
+    color:rgba(255, 255, 255, 0.5);
     margin-top: 4px;
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    margin-left: 5px;
 }
